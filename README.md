@@ -44,4 +44,4 @@ Formalisation de la détection, de l'escalade et de la remédiation en cas d'ale
 *   **Traçabilité** : Mise en place d'un cadre d'audit pour les accès administrateurs et les logs techniques.
 
 ---
-[📄 Consulter le dossier de conformité complet (PDF)](./docs/)
+[📄 Consulter le dossier de conformité complet (PDF)](./Document_GRC/)
