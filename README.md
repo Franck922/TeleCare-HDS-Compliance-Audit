@@ -20,7 +20,7 @@ Ce projet simule une mission de Responsable de la Sécurité des Systèmes d'Inf
 J'ai produit un écosystème documentaire normatif répondant aux exigences du référentiel HDS et de l'ISO 27001 :
 
 ### 1. Politique de Sécurité des SI (PSSI)
-Définition du cadre stratégique global pour assurer la Confidentialité, l'Intégrité et la Disponibilité (DIC) des flux de santé au sein du cloud public.
+Définition du cadre stratégique global pour assurer la Confidentialité, l'Intégrité, la Disponibilité et la Traçabilité (DICT) des flux de santé au sein du cloud public.
 
 ### 2. Politique de Protection des Données de Santé
 *   Mise en œuvre des exigences du **RGPD**.
